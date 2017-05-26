@@ -1,3 +1,5 @@
+## **a cura di Andrea Borruso (a seguito di mia richiesta di help)**
+
 Un punto di partenza teorico è questo https://developers.google.com/sheets/api/v3/worksheets.
 
 A partire da questo spreadsheet di esempio https://docs.google.com/spreadsheets/d/1m45f7Acta5HJyl3-wor0UlqW8-yKl3oE9pHQieGM984 prendi l’ID diciamo del file (capirai dopo perché dico del file).
