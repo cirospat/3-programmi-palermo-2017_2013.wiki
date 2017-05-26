@@ -12,6 +12,7 @@ E te la guardi in vista codice:
 view-source:https://spreadsheets.google.com/feeds/worksheets/1m45f7Acta5HJyl3-wor0UlqW8-yKl3oE9pHQieGM984/private/full
 
 Con cui ottieni
+
 codice in formato immagine
 ![](https://s21.postimg.org/6cx3xuiaf/image.jpg) 
  
