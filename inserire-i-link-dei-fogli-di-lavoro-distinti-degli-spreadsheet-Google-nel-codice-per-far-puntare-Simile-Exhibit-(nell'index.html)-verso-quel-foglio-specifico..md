@@ -2,11 +2,13 @@
 
 Un punto di partenza teorico è questo https://developers.google.com/sheets/api/v3/worksheets.
 
-A partire da questo spreadsheet di esempio https://docs.google.com/spreadsheets/d/1m45f7Acta5HJyl3-wor0UlqW8-yKl3oE9pHQieGM984 prendi l’ID diciamo del file (capirai dopo perché dico del file).
+A partire da questo spreadsheet di esempio https://docs.google.com/spreadsheets/d/1m45f7Acta5HJyl3-wor0UlqW8-yKl3oE9pHQieGM984 
+prendi l’ID diciamo del file (capirai dopo perché dico del file).
 
 E lo usi per costruire questa chiamate di base
 
 https://spreadsheets.google.com/feeds/worksheets/YOUR_SPREADSHEET_ID/private/full
+
 E te la guardi in vista codice:
 
 view-source:https://spreadsheets.google.com/feeds/worksheets/1m45f7Acta5HJyl3-wor0UlqW8-yKl3oE9pHQieGM984/private/full
