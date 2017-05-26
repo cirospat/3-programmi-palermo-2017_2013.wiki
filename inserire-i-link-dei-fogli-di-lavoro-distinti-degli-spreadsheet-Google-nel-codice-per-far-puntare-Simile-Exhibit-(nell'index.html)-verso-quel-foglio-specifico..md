@@ -1,4 +1,4 @@
-``**a cura di Andrea Borruso (a seguito di mia richiesta di help)**
+**a cura di Andrea Borruso (a seguito di mia richiesta di help)**
 
 Un punto di partenza teorico è questo https://developers.google.com/sheets/api/v3/worksheets.
 
